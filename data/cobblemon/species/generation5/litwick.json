@@ -226,7 +226,7 @@
       "requirements": [
         {
           "variant": "level",
-          "minLevel": 41
+          "minLevel": 31
         }
       ]
     }
