@@ -1,0 +1,308 @@
+{
+    "implemented":  true,
+    "nationalPokedexNumber":  1290,
+    "name":  "gargrave",
+    "primaryType":  "dark",
+    "secondaryType":  "rock",
+    "maleRatio":  0.5,
+    "height":  19,
+    "weight":  1463,
+    "pokedex":  [
+                    "cobblemon.species.gargrave.desc"
+                ],
+    "labels":  [
+                   "fakemon",
+                   "alatia"
+               ],
+    "eggGroups":  [
+                      "mineral",
+                      "dragon"
+                  ],
+    "evYield":  {
+                    "hp":  0,
+                    "attack":  2,
+                    "defence":  0,
+                    "special_attack":  0,
+                    "special_defence":  0,
+                    "speed":  0
+                },
+    "baseExperienceYield":  220,
+    "experienceGroup":  "medium_slow",
+    "catchRate":  45,
+    "eggCycles":  25,
+    "baseFriendship":  50,
+    "shoulderMountable":  false,
+    "standingEyeHeight":  0.7,
+    "baseScale":  1,
+    "hitbox":  {
+                   "width":  2.3,
+                   "height":  1.4,
+                   "fixed":  false
+               },
+    "riding":  {
+                   "behaviours":  {
+                                      "AIR":  {
+                                                  "key":  "cobblemon:air/bird",
+                                                  "rideSounds":  [
+                                                                     {
+                                                                         "muffleEnabled":  true,
+                                                                         "pitchExpr":  "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                                                                         "playForNonPassengers":  false,
+                                                                         "playForPassengers":  true,
+                                                                         "soundLocation":  "cobblemon:ride.loop.wind.stereo",
+                                                                         "volumeExpr":  "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+                                                                     },
+                                                                     {
+                                                                         "muffleEnabled":  true,
+                                                                         "pitchExpr":  "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                                                                         "playForNonPassengers":  true,
+                                                                         "playForPassengers":  false,
+                                                                         "soundLocation":  "cobblemon:ride.loop.wind.mono",
+                                                                         "volumeExpr":  "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+                                                                     },
+                                                                     {
+                                                                         "muffleEnabled":  true,
+                                                                         "pitchExpr":  "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                                                                         "playForNonPassengers":  false,
+                                                                         "playForPassengers":  true,
+                                                                         "soundLocation":  "cobblemon:ride.loop.plumage.stereo",
+                                                                         "volumeExpr":  "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+                                                                     },
+                                                                     {
+                                                                         "muffleEnabled":  true,
+                                                                         "pitchExpr":  "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                                                                         "playForNonPassengers":  true,
+                                                                         "playForPassengers":  false,
+                                                                         "soundLocation":  "cobblemon:ride.loop.plumage.mono",
+                                                                         "volumeExpr":  "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+                                                                     }
+                                                                 ],
+                                                  "canJump":  false,
+                                                  "canSprint":  true,
+                                                  "stats":  {
+                                                                "ACCELERATION":  "60-75",
+                                                                "JUMP":  "0-1",
+                                                                "SKILL":  "40-50",
+                                                                "SPEED":  "40-60",
+                                                                "STAMINA":  "35-70"
+                                                            }
+                                              },
+                                      "LAND":  {
+                                                   "key":  "cobblemon:land/horse",
+                                                   "rideSounds":  [
+
+                                                                  ],
+                                                   "canJump":  false,
+                                                   "canSprint":  false,
+                                                   "stats":  {
+                                                                 "ACCELERATION":  "10-20",
+                                                                 "JUMP":  "0-1",
+                                                                 "SKILL":  "30-35",
+                                                                 "SPEED":  "5-10",
+                                                                 "STAMINA":  "35-70"
+                                                             }
+                                               }
+                                  },
+                   "seats":  [
+                                 {
+                                     "locator":  "seat_1"
+                                 },
+                                 {
+                                     "locator":  "seat_2"
+                                 },
+                                 {
+                                     "locator":  "seat_3"
+                                 },
+                                 {
+                                     "locator":  "seat_4"
+                                 }
+                             ]
+               },
+    "behaviour":  {
+                      "herd":  {
+                                   "maxSize":  "8",
+                                   "toleratedLeaders":  [
+                                                            {
+                                                                "pokemon":  "gargrave",
+                                                                "tier":  1
+                                                            }
+                                                        ]
+                               },
+                      "combat":  {
+                                     "willDefendSelf":  true,
+                                     "willDefendOwner":  true,
+                                     "willFlee":  false
+                                 },
+                      "resting":  {
+                                      "canSleep":  true,
+                                      "depth":  "normal",
+                                      "light":  "4-15",
+                                      "willSleepOnBed":  false,
+                                      "times":  "day",
+                                      "drowsyChance":  0.0333,
+                                      "rouseChance":  0.0042
+                                  },
+                      "moving":  {
+                                     "canLook":  true,
+                                     "walk":  {
+                                                  "walkSpeed":  0.23,
+                                                  "canWalk":  true,
+                                                  "avoidsLand":  false
+                                              },
+                                     "swim":  {
+                                                  "swimSpeed":  0.3,
+                                                  "canSwimInWater":  false,
+                                                  "canBreatheUnderwater":  false
+                                              },
+                                     "fly":  {
+                                                 "canFly":  true,
+                                                 "flySpeedHorizontal":  0.3
+                                             }
+                                 }
+                  },
+    "drops":  {
+                  "amount":  1,
+                  "entries":  [
+                                  {
+                                      "item":  "minecraft:blackstone",
+                                      "quantityRange":  "2-5",
+                                      "percentage":  100
+                                  },
+                                  {
+                                      "item":  "minecraft:andesite",
+                                      "quantityRange":  "1-3",
+                                      "percentage":  100
+                                  }
+                              ]
+              },
+    "forms":  [
+                  {
+                      "name":  "taxi",
+                      "aspects":  [
+                                      "cosmetic_item-minecart"
+                                  ]
+                  }
+              ],
+    "preEvolution":  "gothicub",
+    "evolutions":  [
+
+                   ],
+    "battleTheme":  "cobblemon:battle.pvw.wild_alatia",
+    "baseStats":  {
+                      "hp":  90,
+                      "attack":  137,
+                      "defence":  122,
+                      "special_attack":  65,
+                      "special_defence":  70,
+                      "speed":  76
+                  },
+    "abilities":  [
+                      "intimidate",
+                      "keeneye",
+                      "stormdrain"
+                  ],
+    "moves":  [
+                  "1:suppressionalatia",
+                  "1:pursuit",
+                  "1:babydolleyes",
+                  "5:rockthrow",
+                  "9:whirlwind",
+                  "13:wingattack",
+                  "17:meanlook",
+                  "21:dragontail",
+                  "25:rocktomb",
+                  "29:rockpolish",
+                  "33:dualwingbeat",
+                  "37:rockslide",
+                  "41:jawlock",
+                  "45:roost",
+                  "49:headsmash",
+                  "53:dragonrush",
+                  "tm:aerialace",
+                  "tm:airslash",
+                  "tm:ancientpower",
+                  "tm:aquatail",
+                  "tm:assurance",
+                  "tm:attract",
+                  "tm:babydolleyes",
+                  "tm:bodypress",
+                  "tm:bodyslam",
+                  "tm:breakingswipe",
+                  "tm:brickbreak",
+                  "tm:bulldoze",
+                  "tm:confide",
+                  "tm:crunch",
+                  "tm:curse",
+                  "tm:darkpulse",
+                  "tm:defog",
+                  "tm:doubleteam",
+                  "tm:doubleedge",
+                  "tm:dragonclaw",
+                  "tm:dragondance",
+                  "tm:dragonpulse",
+                  "tm:dragontail",
+                  "tm:dualwingbeat",
+                  "tm:earthquake",
+                  "tm:embargo",
+                  "tm:endure",
+                  "tm:facade",
+                  "tm:faketears",
+                  "tm:fly",
+                  "tm:gigaimpact",
+                  "tm:headbutt",
+                  "tm:highhorsepower",
+                  "tm:honeclaws",
+                  "tm:hydropump",
+                  "tm:hyperbeam",
+                  "tm:icefang",
+                  "tm:imprison",
+                  "tm:irondefense",
+                  "tm:ironhead",
+                  "tm:irontail",
+                  "tm:knockoff",
+                  "tm:lashout",
+                  "tm:liquidation",
+                  "tm:meteorbeam",
+                  "tm:muddywater",
+                  "tm:nastyplot",
+                  "tm:outrage",
+                  "tm:payback",
+                  "tm:powergem",
+                  "tm:protect",
+                  "tm:psychicfangs",
+                  "tm:raindance",
+                  "tm:rest",
+                  "tm:roar",
+                  "tm:rockblast",
+                  "tm:rockpolish",
+                  "tm:rockslide",
+                  "tm:rocktomb",
+                  "tm:roost",
+                  "tm:round",
+                  "tm:sandstorm",
+                  "tm:scaryface",
+                  "tm:shadowclaw",
+                  "tm:sleeptalk",
+                  "tm:smackdown",
+                  "tm:snarl",
+                  "tm:snore",
+                  "tm:stealthrock",
+                  "tm:stoneedge",
+                  "tm:substitute",
+                  "tm:suckerpunch",
+                  "tm:superpower",
+                  "tm:surf",
+                  "tm:tailwind",
+                  "tm:terablast",
+                  "tm:thief",
+                  "tm:thunderfang",
+                  "tm:torment",
+                  "tm:uturn",
+                  "tm:waterpulse",
+                  "tm:waterfall",
+                  "egg:poisonfang",
+                  "egg:powertrip",
+                  "egg:spiritbreak",
+                  "egg:memento"
+              ]
+}

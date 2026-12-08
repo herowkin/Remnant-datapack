@@ -1,0 +1,280 @@
+{
+    "implemented":  true,
+    "nationalPokedexNumber":  1301,
+    "name":  "drakoceros",
+    "primaryType":  "bug",
+    "secondaryType":  "dragon",
+    "maleRatio":  0.5,
+    "height":  26,
+    "weight":  2054,
+    "pokedex":  [
+                    "cobblemon.species.drakoceros.desc"
+                ],
+    "labels":  [
+                   "fakemon",
+                   "alatia",
+                   "pseudo_legendary"
+               ],
+    "eggGroups":  [
+                      "bug",
+                      "dragon"
+                  ],
+    "baseStats":  {
+                      "hp":  102,
+                      "attack":  145,
+                      "defence":  120,
+                      "special_attack":  80,
+                      "special_defence":  98,
+                      "speed":  55
+                  },
+    "evYield":  {
+                    "hp":  0,
+                    "attack":  3,
+                    "defence":  0,
+                    "special_attack":  0,
+                    "special_defence":  0,
+                    "speed":  0
+                },
+    "baseExperienceYield":  300,
+    "experienceGroup":  "slow",
+    "catchRate":  45,
+    "eggCycles":  40,
+    "baseFriendship":  50,
+    "shoulderMountable":  false,
+    "standingEyeHeight":  0.55,
+    "baseScale":  1,
+    "hitbox":  {
+                   "width":  3,
+                   "height":  2.6,
+                   "fixed":  false
+               },
+    "riding":  {
+                   "behaviours":  {
+                                      "AIR":  {
+                                                  "key":  "cobblemon:air/bird",
+                                                  "rideSounds":  [
+                                                                     {
+                                                                         "muffleEnabled":  true,
+                                                                         "pitchExpr":  "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                                                                         "playForNonPassengers":  false,
+                                                                         "playForPassengers":  true,
+                                                                         "soundLocation":  "cobblemon:ride.loop.wind.stereo",
+                                                                         "volumeExpr":  "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+                                                                     },
+                                                                     {
+                                                                         "muffleEnabled":  true,
+                                                                         "pitchExpr":  "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                                                                         "playForNonPassengers":  true,
+                                                                         "playForPassengers":  false,
+                                                                         "soundLocation":  "cobblemon:ride.loop.wind.mono",
+                                                                         "volumeExpr":  "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+                                                                     }
+                                                                 ],
+                                                  "stats":  {
+                                                                "ACCELERATION":  "75-100",
+                                                                "JUMP":  "40-75",
+                                                                "SKILL":  "55-85",
+                                                                "SPEED":  "55-70",
+                                                                "STAMINA":  "40-75"
+                                                            }
+                                              },
+                                      "LAND":  {
+                                                   "key":  "cobblemon:land/horse",
+                                                   "rideSounds":  [
+
+                                                                  ],
+                                                   "stats":  {
+                                                                 "ACCELERATION":  "70-90",
+                                                                 "JUMP":  "40-60",
+                                                                 "SKILL":  "10-40",
+                                                                 "SPEED":  "35-60",
+                                                                 "STAMINA":  "45-85"
+                                                             }
+                                               }
+                                  },
+                   "seats":  [
+                                 {
+                                     "locator":  "seat_1"
+                                 },
+                                 {
+                                     "locator":  "seat_2"
+                                 },
+                                 {
+                                     "locator":  "seat_3"
+                                 }
+                             ]
+               },
+    "behaviour":  {
+                      "herd":  {
+                                   "maxSize":  "6",
+                                   "toleratedLeaders":  [
+                                                            {
+                                                                "pokemon":  "drakoceros female",
+                                                                "tier":  1
+                                                            }
+                                                        ]
+                               },
+                      "moving":  {
+                                     "fly":  {
+                                                 "canFly":  true
+                                             },
+                                     "walk":  {
+                                                  "walkSpeed":  0.35
+                                              },
+                                     "swim":  {
+                                                  "avoidsWater":  true
+                                              }
+                                 },
+                      "resting":  {
+                                      "canSleep":  true,
+                                      "light":  "0-4",
+                                      "times":  [
+                                                    "night, noon"
+                                                ],
+                                      "drowsyChance":  0.0333,
+                                      "rouseChance":  0.0042
+                                  },
+                      "combat":  {
+                                     "willDefendSelf":  true,
+                                     "willDefendOwner":  true,
+                                     "willFlee":  false
+                                 }
+                  },
+    "ai":  [
+               {
+                   "type":  "cobblemon:add_tasks_to_activity",
+                   "activity":  "idle",
+                   "tasksByPriority":  {
+                                           "7":  [
+                                                     {
+                                                         "type":  "cobblemon:hate_entity",
+                                                         "entityCondition":  "q.entity.is_pokemon \u0026\u0026 q.entity.species.identifier == \u0027cobblemon:drakoceros male\u0027"
+                                                     }
+                                                 ]
+                                       }
+               }
+           ],
+    "drops":  {
+                  "amount":  5,
+                  "entries":  [
+                                  {
+                                      "item":  "cobblemon:silver_powder",
+                                      "percentage":  25
+                                  },
+                                  {
+                                      "item":  "cobblemon:wepear_berry",
+                                      "percentage":  50
+                                  },
+                                  {
+                                      "item":  "cobblemon:dragon_fang",
+                                      "percentage":  25
+                                  }
+                              ]
+              },
+    "preEvolution":  "drakoon_alatia",
+    "battleTheme":  "cobblemon:battle.pvw.wild_alatia",
+    "abilities":  [
+                      "shedskin",
+                      "swarm",
+                      "h:flashfire"
+                  ],
+    "moves":  [
+                  "1:shelter",
+                  "1:stockpile",
+                  "1:swallow",
+                  "1:spitup",
+                  "1:stringshot",
+                  "1:bugbite",
+                  "1:bide",
+                  "1:dragonbreath",
+                  "6:scaryface",
+                  "12:furycutter",
+                  "18:acrobatics",
+                  "24:takedown",
+                  "30:roar",
+                  "36:lunge",
+                  "42:dragonrush",
+                  "48:roost",
+                  "54:dragondance",
+                  "63:megahorn",
+                  "70:headlongrush",
+                  "78:outrage",
+                  "tm:acrobatics",
+                  "tm:agility",
+                  "tm:attract",
+                  "tm:bodypress",
+                  "tm:bodyslam",
+                  "tm:bounce",
+                  "tm:breakingswipe",
+                  "tm:bugbite",
+                  "tm:bugbuzz",
+                  "tm:bulkup",
+                  "tm:bulldoze",
+                  "tm:confide",
+                  "tm:crunch",
+                  "tm:defog",
+                  "tm:doubleedge",
+                  "tm:doubleteam",
+                  "tm:dracometeor",
+                  "tm:dragoncheer",
+                  "tm:dragonclaw",
+                  "tm:dragondance",
+                  "tm:dragonpulse",
+                  "tm:dragontail",
+                  "tm:dualwingbeat",
+                  "tm:earthquake",
+                  "tm:endure",
+                  "tm:facade",
+                  "tm:fireblast",
+                  "tm:firefang",
+                  "tm:flareblitz",
+                  "tm:fly",
+                  "tm:furycutter",
+                  "tm:gigadrain",
+                  "tm:gigaimpact",
+                  "tm:headbutt",
+                  "tm:heatcrash",
+                  "tm:heavyslam",
+                  "tm:icefang",
+                  "tm:irondefense",
+                  "tm:ironhead",
+                  "tm:irontail",
+                  "tm:lashout",
+                  "tm:leechlife",
+                  "tm:lunge",
+                  "tm:outrage",
+                  "tm:pinmissile",
+                  "tm:pounce",
+                  "tm:protect",
+                  "tm:rest",
+                  "tm:roar",
+                  "tm:roost",
+                  "tm:round",
+                  "tm:scaryface",
+                  "tm:signalbeam",
+                  "tm:silverwind",
+                  "tm:skittersmack",
+                  "tm:sleeptalk",
+                  "tm:smartstrike",
+                  "tm:snore",
+                  "tm:steelwing",
+                  "tm:stompingtantrum",
+                  "tm:strength",
+                  "tm:stringshot",
+                  "tm:strugglebug",
+                  "tm:substitute",
+                  "tm:sunnyday",
+                  "tm:superpower",
+                  "tm:takedown",
+                  "tm:terablast",
+                  "tm:thunderfang",
+                  "tm:trailblaze",
+                  "tm:twister",
+                  "tm:uturn",
+                  "tm:zenheadbutt",
+                  "egg:hornleech",
+                  "egg:counter",
+                  "egg:flail",
+                  "egg:rapidspin"
+              ]
+}

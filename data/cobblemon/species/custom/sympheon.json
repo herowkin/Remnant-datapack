@@ -1,0 +1,176 @@
+{
+    "implemented":  true,
+    "nationalPokedexNumber":  1286,
+    "name":  "sympheon",
+    "primaryType":  "normal",
+    "maleRatio":  0.875,
+    "height":  11,
+    "weight":  254,
+    "pokedex":  [
+                    "cobblemon.species.sympheon.desc"
+                ],
+    "labels":  [
+                   "fakemon",
+                   "alatia"
+               ],
+    "eggGroups":  [
+                      "field"
+                  ],
+    "baseStats":  {
+                      "hp":  95,
+                      "attack":  65,
+                      "defence":  65,
+                      "special_attack":  130,
+                      "special_defence":  110,
+                      "speed":  60
+                  },
+    "evYield":  {
+                    "hp":  0,
+                    "attack":  0,
+                    "defence":  0,
+                    "special_attack":  2,
+                    "special_defence":  0,
+                    "speed":  0
+                },
+    "baseExperienceYield":  184,
+    "experienceGroup":  "medium_fast",
+    "catchRate":  45,
+    "eggCycles":  35,
+    "baseFriendship":  50,
+    "shoulderMountable":  false,
+    "baseScale":  0.8,
+    "hitbox":  {
+                   "width":  1.3,
+                   "height":  1.3,
+                   "fixed":  false
+               },
+    "behaviour":  {
+                      "combat":  {
+                                     "willDefendSelf":  true,
+                                     "willDefendOwner":  true,
+                                     "willFlee":  false
+                                 },
+                      "resting":  {
+                                      "canSleep":  true,
+                                      "depth":  "normal",
+                                      "light":  "0-4",
+                                      "willSleepOnBed":  true,
+                                      "drowsyChance":  0.0333,
+                                      "rouseChance":  0.0042
+                                  },
+                      "moving":  {
+                                     "canLook":  true,
+                                     "walk":  {
+                                                  "walkSpeed":  0.28,
+                                                  "canWalk":  true,
+                                                  "avoidsLand":  false
+                                              },
+                                     "swim":  {
+                                                  "swimSpeed":  0.3,
+                                                  "canSwimInWater":  false,
+                                                  "canBreatheUnderwater":  false
+                                              },
+                                     "fly":  {
+                                                 "canFly":  false,
+                                                 "flySpeedHorizontal":  0.3
+                                             }
+                                 }
+                  },
+    "drops":  {
+                  "amount":  1,
+                  "entries":  [
+                                  {
+                                      "item":  "minecraft:string",
+                                      "quantityRange":  "1-3",
+                                      "percentage":  25
+                                  }
+                              ]
+              },
+    "preEvolution":  "eevee",
+    "battleTheme":  "cobblemon:battle.pvw.wild_alatia",
+    "abilities":  [
+                      "soundproof",
+                      "h:normalize"
+                  ],
+    "moves":  [
+                  "0:round",
+                  "0:covet",
+                  "0:bite",
+                  "0:copycat",
+                  "0:batonpass",
+                  "0:takedown",
+                  "0:charm",
+                  "0:doubleedge",
+                  "0:helpinghand",
+                  "0:tackle",
+                  "0:growl",
+                  "0:tailwhip",
+                  "5:sandattack",
+                  "10:quickattack",
+                  "15:babydolleyes",
+                  "20:sing",
+                  "25:uproar",
+                  "30:spotlight",
+                  "35:torchsong",
+                  "40:hypervoice",
+                  "45:partingshot",
+                  "55:lastresort",
+                  "tm:alluringvoice",
+                  "tm:attract",
+                  "tm:babydolleyes",
+                  "tm:batonpass",
+                  "tm:bodyslam",
+                  "tm:calmmind",
+                  "tm:charm",
+                  "tm:coaching",
+                  "tm:confide",
+                  "tm:covet",
+                  "tm:curse",
+                  "tm:dig",
+                  "tm:disarmingvoice",
+                  "tm:doubleedge",
+                  "tm:doubleteam",
+                  "tm:echoedvoice",
+                  "tm:endure",
+                  "tm:facade",
+                  "tm:faketears",
+                  "tm:headbutt",
+                  "tm:helpinghand",
+                  "tm:hyperbeam",
+                  "tm:hypervoice",
+                  "tm:lastresort",
+                  "tm:mudslap",
+                  "tm:protect",
+                  "tm:psychup",
+                  "tm:psychicnoise",
+                  "tm:raindance",
+                  "tm:reflect",
+                  "tm:rest",
+                  "tm:roar",
+                  "tm:screech",
+                  "tm:shadowball",
+                  "tm:skillswap",
+                  "tm:sleeptalk",
+                  "tm:snarl",
+                  "tm:snore",
+                  "tm:storedpower",
+                  "tm:substitute",
+                  "tm:sunnyday",
+                  "tm:swift",
+                  "tm:takedown",
+                  "tm:taunt",
+                  "tm:terablast",
+                  "tm:trailblaze",
+                  "tm:uproar",
+                  "tm:weatherball",
+                  "tm:workup",
+                  "egg:curse",
+                  "egg:detect",
+                  "egg:doublekick",
+                  "egg:flail",
+                  "egg:mudslap",
+                  "egg:tickle",
+                  "egg:wish",
+                  "egg:yawn"
+              ]
+}
