@@ -1,0 +1,176 @@
+{
+    "implemented":  true,
+    "nationalPokedexNumber":  1268,
+    "name":  "weavanny",
+    "primaryType":  "bug",
+    "secondaryType":  "dark",
+    "maleRatio":  0.5,
+    "height":  13,
+    "weight":  216,
+    "pokedex":  [
+                    "cobblemon.species.weavanny.desc"
+                ],
+    "labels":  [
+                   "fakemon",
+                   "alatia"
+               ],
+    "eggGroups":  [
+                      "bug"
+                  ],
+    "evYield":  {
+                    "hp":  0,
+                    "attack":  3,
+                    "defence":  0,
+                    "special_attack":  0,
+                    "special_defence":  0,
+                    "speed":  0
+                },
+    "baseExperienceYield":  230,
+    "experienceGroup":  "medium_slow",
+    "catchRate":  45,
+    "eggCycles":  15,
+    "baseFriendship":  50,
+    "shoulderMountable":  false,
+    "baseScale":  1.1,
+    "hitbox":  {
+                   "width":  1.4,
+                   "height":  1.6,
+                   "fixed":  false
+               },
+    "behaviour":  {
+                      "herd":  {
+                                   "maxSize":  "6"
+                               },
+                      "combat":  {
+                                     "willDefendSelf":  true,
+                                     "willDefendOwner":  true,
+                                     "willFlee":  false
+                                 },
+                      "resting":  {
+                                      "canSleep":  false,
+                                      "depth":  "normal",
+                                      "light":  "0-4",
+                                      "willSleepOnBed":  false,
+                                      "drowsyChance":  0.0333,
+                                      "rouseChance":  0.0042
+                                  },
+                      "moving":  {
+                                     "canLook":  true,
+                                     "walk":  {
+                                                  "walkSpeed":  0.4,
+                                                  "canWalk":  true,
+                                                  "avoidsLand":  false
+                                              },
+                                     "swim":  {
+                                                  "swimSpeed":  0.3,
+                                                  "canSwimInWater":  false,
+                                                  "canBreatheUnderwater":  false
+                                              },
+                                     "fly":  {
+                                                 "canFly":  false,
+                                                 "flySpeedHorizontal":  0.3
+                                             }
+                                 }
+                  },
+    "drops":  {
+                  "amount":  "4",
+                  "entries":  [
+                                  {
+                                      "item":  "minecraft:spider_eye",
+                                      "quantityRange":  "2-4"
+                                  },
+                                  {
+                                      "item":  "minecraft:string",
+                                      "quantityRange":  "2-4"
+                                  }
+                              ]
+              },
+    "moves":  [
+                  "1:tackle",
+                  "1:stringshot",
+                  "8:poisonfang",
+                  "10:spiderweb",
+                  "15:furycutter",
+                  "22:pursuit",
+                  "29:furyattack",
+                  "31:stickyweb",
+                  "36:crunch",
+                  "43:flail",
+                  "46:swordsdance",
+                  "50:leechlife",
+                  "tm:aerialace",
+                  "tm:agility",
+                  "tm:assurance",
+                  "tm:attract",
+                  "tm:batonpass",
+                  "tm:brickbreak",
+                  "tm:bugbite",
+                  "tm:bugbuzz",
+                  "tm:confide",
+                  "tm:crosspoison",
+                  "tm:cut",
+                  "tm:darkpulse",
+                  "tm:doubleteam",
+                  "tm:electroweb",
+                  "tm:facade",
+                  "tm:faketears",
+                  "tm:falseswipe",
+                  "tm:fling",
+                  "tm:foulplay",
+                  "tm:furycutter",
+                  "tm:gigaimpact",
+                  "tm:honeclaws",
+                  "tm:infestation",
+                  "tm:irondefense",
+                  "tm:knockoff",
+                  "tm:leechlife",
+                  "tm:lightscreen",
+                  "tm:lunge",
+                  "tm:nastyplot",
+                  "tm:payback",
+                  "tm:poisonjab",
+                  "tm:pounce",
+                  "tm:protect",
+                  "tm:raindance",
+                  "tm:reflect",
+                  "tm:rest",
+                  "tm:revenge",
+                  "tm:round",
+                  "tm:shadowclaw",
+                  "tm:signalbeam",
+                  "tm:skittersmack",
+                  "tm:sleeptalk",
+                  "tm:snatch",
+                  "tm:stringshot",
+                  "tm:strugglebug",
+                  "tm:suckerpunch",
+                  "tm:terablast",
+                  "tm:thief",
+                  "tm:throatchop",
+                  "tm:torment",
+                  "tm:toxic",
+                  "tm:trailblaze",
+                  "tm:tripleaxel",
+                  "tm:xscissor",
+                  "egg:toxicthread",
+                  "egg:switcheroo",
+                  "egg:firstimpression",
+                  "egg:feintattack",
+                  "egg:perishsong",
+                  "egg:silktrap"
+              ],
+    "preEvolution":  "silkloon",
+    "battleTheme":  "cobblemon:battle.pvw.wild_alatia",
+    "baseStats":  {
+                      "hp":  75,
+                      "attack":  108,
+                      "defence":  75,
+                      "special_attack":  70,
+                      "special_defence":  90,
+                      "speed":  92
+                  },
+    "abilities":  [
+                      "swarm",
+                      "h:technician"
+                  ]
+}

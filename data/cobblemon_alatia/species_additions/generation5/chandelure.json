@@ -1,0 +1,194 @@
+{
+    "target":  "cobblemon:chandelure",
+    "forms":  [
+                  {
+                      "name":  "alatian",
+                      "nationalPokedexNumber":  1257,
+                      "aspects":  [
+                                      "alatian"
+                                  ],
+                      "primaryType":  "ghost",
+                      "secondaryType":  "fairy",
+                      "maleRatio":  0.5,
+                      "height":  18,
+                      "weight":  360,
+                      "pokedex":  [
+                                      "cobblemon.species.chandelure_alatian.desc"
+                                  ],
+                      "labels":  [
+                                     "fakemon",
+                                     "alatia",
+                                     "alatia_regional"
+                                 ],
+                      "eggGroups":  [
+                                        "amorphous"
+                                    ],
+                      "evYield":  {
+                                      "hp":  0,
+                                      "attack":  0,
+                                      "defence":  3,
+                                      "special_attack":  0,
+                                      "special_defence":  0,
+                                      "speed":  0
+                                  },
+                      "baseExperienceYield":  260,
+                      "experienceGroup":  "medium_slow",
+                      "catchRate":  45,
+                      "eggCycles":  20,
+                      "baseFriendship":  50,
+                      "shoulderMountable":  false,
+                      "baseScale":  0.7,
+                      "hitbox":  {
+                                     "width":  2,
+                                     "height":  2.5,
+                                     "fixed":  false
+                                 },
+                      "behaviour":  {
+                                        "herd":  {
+                                                     "maxSize":  "4"
+                                                 },
+                                        "combat":  {
+                                                       "willDefendSelf":  true,
+                                                       "willDefendOwner":  true,
+                                                       "willFlee":  false
+                                                   },
+                                        "resting":  {
+                                                        "canSleep":  true,
+                                                        "depth":  "normal",
+                                                        "light":  "0-4",
+                                                        "willSleepOnBed":  false,
+                                                        "times":  "night"
+                                                    },
+                                        "moving":  {
+                                                       "canLook":  true,
+                                                       "walk":  {
+                                                                    "canWalk":  true,
+                                                                    "avoidsLand":  false
+                                                                },
+                                                       "swim":  {
+                                                                    "swimSpeed":  0.3,
+                                                                    "canSwimInWater":  false,
+                                                                    "canBreatheUnderwater":  false,
+                                                                    "avoidsWater":  true,
+                                                                    "canSwimInLava":  true
+                                                                },
+                                                       "fly":  {
+                                                                   "canFly":  true,
+                                                                   "flySpeedHorizontal":  0.3
+                                                               },
+                                                       "fireImmune":  true
+                                                   }
+                                    },
+                      "drops":  {
+                                    "amount":  5,
+                                    "entries":  [
+                                                    {
+                                                        "item":  "minecraft:candle",
+                                                        "quantityRange":  "1",
+                                                        "percentage":  50
+                                                    },
+                                                    {
+                                                        "item":  "cobblemon:spell_tag",
+                                                        "quantityRange":  "1",
+                                                        "percentage":  25
+                                                    },
+                                                    {
+                                                        "item":  "cobblemon:shiny_stone",
+                                                        "quantityRange":  "1",
+                                                        "percentage":  25
+                                                    }
+                                                ]
+                                },
+                      "preEvolution":  "lampent alatian",
+                      "lightingData":  {
+                                           "lightLevel":  15,
+                                           "liquidGlowMode":  "BOTH"
+                                       },
+                      "battleTheme":  "cobblemon:battle.pvw.wild_alatia",
+                      "baseStats":  {
+                                        "hp":  90,
+                                        "attack":  55,
+                                        "defence":  90,
+                                        "special_attack":  80,
+                                        "special_defence":  145,
+                                        "speed":  60
+                                    },
+                      "abilities":  [
+                                        "flashfire",
+                                        "lingeringaroma",
+                                        "h:neutralizinggas"
+                                    ],
+                      "moves":  [
+                                    "1:astonish",
+                                    "1:smog",
+                                    "1:fairywind",
+                                    "1:flash",
+                                    "1:confuseray",
+                                    "1:hex",
+                                    "1:willowisp",
+                                    "1:drainingkiss",
+                                    "1:nightshade",
+                                    "1:spotlight",
+                                    "1:shadowball",
+                                    "1:dazzlinggleam",
+                                    "1:aromatherapy",
+                                    "1:painsplit",
+                                    "1:moonblast",
+                                    "1:mistyterrain",
+                                    "tm:allyswitch",
+                                    "tm:attract",
+                                    "tm:calmmind",
+                                    "tm:confide",
+                                    "tm:confuseray",
+                                    "tm:curse",
+                                    "tm:darkpulse",
+                                    "tm:dazzlinggleam",
+                                    "tm:defog",
+                                    "tm:doubleteam",
+                                    "tm:endure",
+                                    "tm:energyball",
+                                    "tm:facade",
+                                    "tm:flamethrower",
+                                    "tm:flash",
+                                    "tm:gigaimpact",
+                                    "tm:haze",
+                                    "tm:heatwave",
+                                    "tm:helpinghand",
+                                    "tm:hex",
+                                    "tm:hyperbeam",
+                                    "tm:imprison",
+                                    "tm:lashout",
+                                    "tm:mistyexplosion",
+                                    "tm:mistyterrain",
+                                    "tm:mysticalfire",
+                                    "tm:nightshade",
+                                    "tm:painsplit",
+                                    "tm:poltergeist",
+                                    "tm:protect",
+                                    "tm:psychic",
+                                    "tm:psychup",
+                                    "tm:rest",
+                                    "tm:round",
+                                    "tm:shadowball",
+                                    "tm:skittersmack",
+                                    "tm:sleeptalk",
+                                    "tm:snore",
+                                    "tm:solarbeam",
+                                    "tm:spite",
+                                    "tm:substitute",
+                                    "tm:sunnyday",
+                                    "tm:taunt",
+                                    "tm:terablast",
+                                    "tm:thief",
+                                    "tm:trailblaze",
+                                    "tm:trick",
+                                    "tm:trickroom",
+                                    "tm:willowisp",
+                                    "egg:acidarmor",
+                                    "egg:clearsmog",
+                                    "egg:memento",
+                                    "egg:sweetscent"
+                                ]
+                  }
+              ]
+}
