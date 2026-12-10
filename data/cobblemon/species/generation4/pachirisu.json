@@ -23,12 +23,12 @@
     "fairy"
   ],
   "baseStats": {
-    "hp": 60,
+    "hp": 65,
     "attack": 45,
     "defence": 70,
     "special_attack": 65,
     "special_defence": 90,
-    "speed": 100
+    "speed": 105
   },
   "evYield": {
     "hp": 0,
