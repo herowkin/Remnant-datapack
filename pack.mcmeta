@@ -1,4 +1,3 @@
-
 {
   "pack": {
     "description": "Cobblemon Remnants Datapack",
@@ -29,10 +28,15 @@
       {
         "namespace": "mega_showdown",
         "path": "worldgen/structure_set/observatory\\.json"
+      },
+      {
+        "namespace": "cobblemon",
+        "path": "species_additions/roserade_wither\\.json"
+      },
+      {
+        "namespace": "cobblemon",
+        "path": "species_additions/roselia_wither\\.json"
       }
-      
-
-
     ]
   }
 }
