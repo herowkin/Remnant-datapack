@@ -15,9 +15,10 @@
                                      "laserdex",
                                      "minecraftian"
                                  ],
-                      "aspects":  [
-                                      "wither_forme"
-                                  ],
+"aspects": [
+    "wither",
+    "wither_forme"
+],
                       "eggGroups":  [
                                         "fairy",
                                         "grass"
