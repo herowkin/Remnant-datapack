@@ -1,0 +1,197 @@
+{
+    "target": "cobblemon:litwick",
+    "features": [
+        "alatian"
+    ],
+    "forms": [
+        {
+            "name": "alatian",
+            "aspects": [
+                "alatian"
+            ],
+            "nationalPokedexNumber": 1255,
+            "primaryType": "ghost",
+            "secondaryType": "fairy",
+            "abilities": [
+                "clearbody",
+                "illuminate",
+                "h:lingeringaroma"
+            ],
+            "baseStats": {
+                "hp": 50,
+                "attack": 30,
+                "defence": 65,
+                "special_attack": 50,
+                "special_defence": 60,
+                "speed": 20
+            },
+            "behaviour": {
+                "herd": {
+                    "maxSize": "2",
+                    "toleratedLeaders": [
+                        {
+                            "pokemon": "litwick alatian",
+                            "tier": 1
+                        }
+                    ]
+                },
+                "resting": {
+                    "canSleep": true,
+                    "depth": "normal",
+                    "light": "0-4",
+                    "willSleepOnBed": false,
+                    "times": "night"
+                },
+                "moving": {
+                    "canLook": true,
+                    "walk": {
+                        "canWalk": true,
+                        "avoidsLand": false
+                    },
+                    "swim": {
+                        "swimSpeed": 0.3,
+                        "canSwimInWater": false,
+                        "canBreatheUnderwater": false
+                    },
+                    "fly": {
+                        "canFly": true,
+                        "flySpeedHorizontal": 0.3
+                    }
+                }
+            },
+            "catchRate": 190,
+            "maleRatio": 0.5,
+            "shoulderMountable": false,
+            "baseExperienceYield": 55,
+            "experienceGroup": "medium_slow",
+            "eggCycles": 20,
+            "eggGroups": [
+                "amorphous"
+            ],
+            "drops": {
+                "amount": 3,
+                "entries": [
+                    {
+                        "item": "minecraft:candle",
+                        "quantityRange": "1",
+                        "percentage": 10
+                    },
+                    {
+                        "item": "cobblemon:spell_tag",
+                        "quantityRange": "1",
+                        "percentage": 5
+                    },
+                    {
+                        "item": "cobblemon:shiny_stone",
+                        "quantityRange": "1",
+                        "percentage": 5
+                    }
+                ]
+            },
+            "moves": [
+                "0:astonish",
+                "0:smog",
+                "4:fairywind",
+                "8:flash",
+                "12:spotlight",
+                "16:hex",
+                "20:willowisp",
+                "24:drainingkiss",
+                "28:nightshade",
+                "32:clearsmog",
+                "36:shadowball",
+                "40:dazzlinggleam",
+                "44:aromatherapy",
+                "48:painsplit",
+                "52:moonblast",
+                "56:mistyterrain",
+                "tm:mistyexplosion",
+                "tm:phantomforce",
+                "tm:protect",
+                "tm:alluringvoice",
+                "tm:flameburst",
+                "tm:incinerate",
+                "tm:sunnyday",
+                "tm:willowisp",
+                "tm:burningjealousy",
+                "tm:energyball",
+                "tm:psybeam",
+                "tm:dazzlinggleam",
+                "tm:sweetscent",
+                "tm:trickroom",
+                "tm:lightscreen",
+                "tm:reflect",
+                "tm:defog",
+                "tm:drainingkiss",
+                "tm:curse",
+                "tm:confuseray",
+                "tm:darkpulse",
+                "tm:shadowball",
+                "tm:taunt",
+                "tm:nightshade",
+                "tm:hex",
+                "tm:flashcannon",
+                "tm:flash",
+                "tm:poltergeist",
+                "tm:aurasphere",
+                "tm:focusblast",
+                "tm:toxic",
+                "tm:endure",
+                "tm:substitute",
+                "tm:solarbeam",
+                "tm:helpinghand",
+                "tm:psychicterrain",
+                "tm:expandingforce",
+                "tm:mistyterrain",
+                "egg:acidarmor",
+                "egg:powersplit",
+                "egg:mist",
+                "egg:haze",
+                "egg:memento",
+                "tutor:signalbeam",
+                "tm:terablast"
+            ],
+            "labels": [
+                "fakemon",
+                "alatia",
+                "alatia_regional"
+            ],
+            "pokedex": [
+                "cobblemon.species.litwick_alatian.desc1"
+            ],
+            "baseScale": 0.8,
+            "hitbox": {
+                "width": 0.6,
+                "height": 0.6,
+                "fixed": false
+            },
+            "baseFriendship": 50,
+            "evYield": {
+                "hp": 0,
+                "attack": 0,
+                "defence": 1,
+                "special_attack": 0,
+                "special_defence": 0,
+                "speed": 0
+            },
+            "height": 3,
+            "weight": 40,
+            "evolutions": [
+                {
+                    "id": "litwick-lampent-level_up",
+                    "variant": "level_up",
+                    "result": "lampent alatian",
+                    "consumeHeldItem": false,
+                    "learnableMoves": [],
+                    "requirements": [
+                        {
+                            "variant": "level",
+                            "minLevel": 31
+                        }
+                    ],
+                    "requiredContext": ""
+                }
+            ]
+        }
+    ]
+}
