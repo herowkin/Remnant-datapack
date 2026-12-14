@@ -178,7 +178,7 @@
         {
           "id": "lampent_alatian-chandelure_alatian-item_interact",
           "variant": "item_interact",
-          "result": "chandelure alatian",
+          "result": "chandelure alatian=true",
           "consumeHeldItem": false,
           "learnableMoves": [],
           "requirements": [],
