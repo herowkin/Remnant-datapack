@@ -176,7 +176,7 @@
       "preEvolution": "litwick alatian",
       "evolutions": [
         {
-          "id": "lampent-chandelure-item_interact",
+          "id": "lampent_alatian-chandelure_alatian-item_interact",
           "variant": "item_interact",
           "result": "chandelure alatian",
           "consumeHeldItem": false,
