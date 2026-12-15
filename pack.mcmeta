@@ -36,7 +36,15 @@
       {
         "namespace": "cobblemon",
         "path": "species_additions/roselia_wither\\.json"
-      }
+      },
+      {
+  "namespace": "cobblemon_alatia",
+  "path": "species_additions/generation5/lampent\\.json"
+},
+{
+  "namespace": "cobblemon_alatia",
+  "path": "species_additions/generation5/chandelure\\.json"
+}
     ]
   }
 }
