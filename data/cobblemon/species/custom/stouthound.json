@@ -1,0 +1,168 @@
+{
+  "implemented": true,
+  "name": "stouthound",
+  "nationalPokedexNumber": 1260,
+  "primaryType": "ghost",
+  "secondaryType": "normal",
+  "abilities": [
+    "cursedbody",
+    "frisk",
+    "h:levitate"
+  ],
+  "baseStats": {
+    "hp": 95,
+    "attack": 75,
+    "defence": 70,
+    "special_attack": 110,
+    "special_defence": 80,
+    "speed": 90
+  },
+  "behaviour": {
+    "combat": {
+      "willDefendSelf": true,
+      "willDefendOwner": true,
+      "willFlee": false
+    },
+    "entityInteract": {
+      "avoidedBySkeleton": true
+    },
+    "resting": {
+      "canSleep": false,
+      "depth": "normal",
+      "light": "0-4",
+      "willSleepOnBed": false,
+      "times": "night"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "walkSpeed": 0.3,
+        "canWalk": true,
+        "avoidsLand": false
+      },
+      "swim": {
+        "swimSpeed": 0.3,
+        "canSwimInWater": false,
+        "canBreatheUnderwater": false
+      },
+      "fly": {
+        "canFly": true,
+        "flySpeedHorizontal": 0.3
+      }
+    }
+  },
+  "catchRate": 45,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 221,
+  "experienceGroup": "medium_slow",
+  "eggCycles": 15,
+  "eggGroups": [
+    "amorphous",
+    "field"
+  ],
+  "drops": {
+    "amount": 4,
+    "entries": [
+      {
+        "item": "cobblemon:spell_tag",
+        "quantityRange": "0-1",
+        "percentage": 25
+      },
+      {
+        "item": "minecraft:bone",
+        "quantityRange": "1-2",
+        "percentage": 50
+      }
+    ]
+  },
+  "moves": [
+    "0:lick",
+    "0:tearfullook",
+    "0:howl",
+    "0:snarl",
+    "0:triattack",
+    "12:return",
+    "19:spite",
+    "24:nightshade",
+    "30:scaryface",
+    "38:curse",
+    "46:pursuit",
+    "54:bittermalice",
+    "62:roar",
+    "70:lastresort",
+    "78:shadowball",
+    "tm:hyperbeam",
+    "tm:thunderwave",
+    "tm:dig",
+    "tm:rest",
+    "tm:snore",
+    "tm:protect",
+    "tm:charm",
+    "tm:attract",
+    "tm:raindance",
+    "tm:frustration",
+    "tm:facade",
+    "tm:helpinghand",
+    "tm:icywind",
+    "tm:payback",
+    "tm:eerieimpulse",
+    "tm:willowisp",
+    "tm:toxic",
+    "tm:round",
+    "tm:snarl",
+    "tm:thunderbolt",
+    "tm:substitute",
+    "tm:reversal",
+    "tm:endure",
+    "tm:sleeptalk",
+    "tm:darkpulse",
+    "tm:shadowball",
+    "tm:uproar",
+    "tm:hypervoice",
+    "tm:workup",
+    "tm:burningjealousy",
+    "tm:dazzlinggleam",
+    "tm:psychicnoise",
+    "tm:tailslap",
+    "tm:swift",
+    "tm:return",
+    "tm:gigaimpact",
+    "tm:mudbomb",
+    "tm:thunder",
+    "tm:focusblast",
+    "tm:steelbeam",
+    "egg:destinybond",
+    "egg:covet",
+    "egg:memento",
+    "egg:afteryou",
+    "egg:yawn",
+    "egg:shadowbone",
+    "tm:terablast"
+  ],
+  "labels": [
+    "fakemon",
+    "alatia"
+  ],
+  "pokedex": [
+    "cobblemon.species.stouthound.desc1"
+  ],
+  "baseScale": 0.7,
+  "hitbox": {
+    "width": 1.8,
+    "height": 2.9,
+    "fixed": false
+  },
+  "baseFriendship": 50,
+  "evYield": {
+    "hp": 1,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 2,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "height": 11,
+  "weight": 435,
+  "preEvolution": "revendier"
+}
