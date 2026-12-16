@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "alloette-vex-soul-lantern-1",
+      "pokemon": "alloette vex=true",
+      "presets": [],
+      "type": "pokemon",
+      "context": "grounded",
+      "bucket": "rare",
+      "level": "15-30",
+      "weight": 5.0,
+      "condition": {
+        "neededNearbyBlocks": [
+          "minecraft:soul_lantern"
+        ],
+        "timeRange": "night"
+      }
+    }
+  ]
+}
